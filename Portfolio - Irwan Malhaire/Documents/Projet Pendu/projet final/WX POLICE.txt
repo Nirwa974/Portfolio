@@ -1,0 +1,48 @@
+WX POLICE
+
+
+
+##wx.FONTFAMILY_DEFAULT → Laisse le système choisir la famille par défaut.
+##
+##wx.FONTFAMILY_DECORATIVE → Polices décoratives (ex. script, fantaisie).
+##
+##wx.FONTFAMILY_ROMAN → Sérif (avec empattements, comme Times New Roman).
+##
+##wx.FONTFAMILY_SCRIPT → Style manuscrit (cursive).
+##
+##wx.FONTFAMILY_SWISS → Sans-serif (ex. Arial, Helvetica).
+##
+##wx.FONTFAMILY_MODERN → Chasse fixe (monospace, ex. Courier).
+##
+##wx.FONTFAMILY_TELETYPE → Synonyme de MODERN.
+
+
+
+##
+##wx.FONTSTYLE_NORMAL
+##
+##wx.FONTSTYLE_SLANT (légèrement incliné)
+##
+##wx.FONTSTYLE_ITALIC
+
+
+
+##wx.FONTWEIGHT_THIN
+##
+##wx.FONTWEIGHT_EXTRALIGHT
+##
+##wx.FONTWEIGHT_LIGHT
+##
+##wx.FONTWEIGHT_NORMAL
+##
+##wx.FONTWEIGHT_MEDIUM
+##
+##wx.FONTWEIGHT_SEMIBOLD
+##
+##wx.FONTWEIGHT_BOLD
+##
+##wx.FONTWEIGHT_EXTRABOLD
+##
+##wx.FONTWEIGHT_HEAVY
+##
+##wx.FONTWEIGHT_EXTRAHEAVY
